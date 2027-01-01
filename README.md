@@ -108,10 +108,9 @@ Practising programming fundamentals and improving coding skills.
 
 <br/>
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=Tarun007-jd&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=7C3AED&text_color=c9d1d9&rank_icon=github" alt="GitHub statistics"/>
+<img height="175" src="https://github-readme-stats-eosin-five-vjmrz7s4zu.vercel.app/api?username=Tarun007-jd&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=7C3AED&text_color=c9d1d9&rank_icon=github" alt="GitHub statistics"/>
 
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tarun007-jd&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&langs_count=6" alt="Most used programming languages"/>
-
+<img height="175" src="https://github-readme-stats-eosin-five-vjmrz7s4zu.vercel.app/api/top-langs/?username=Tarun007-jd&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&langs_count=6" alt="Most used programming languages"/>
 <br/><br/>
 
 <img width="70%" src="https://streak-stats.demolab.com?user=Tarun007-jd&theme=midnight-purple&hide_border=true&background=0D1117&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA" alt="GitHub contribution streak"/>
