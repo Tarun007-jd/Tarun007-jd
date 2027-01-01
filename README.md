@@ -6,7 +6,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&height=65&lines=Building+Scalable+Web+Experiences;React+%7C+Node.js+%7C+MongoDB;Turning+Ideas+into+Real+Projects)](https://git.io/typing-svg)
 
-<a href="https://portfolio-vert-alpha-18.vercel.app/#home"><img src="https://img.shields.io/badge/◈_Portfolio-7C3AED?style=for-the-badge&logoColor=white&labelColor=0f0c29" alt="Portfolio"/></a>
+<a href="https://tarundharsanrj.vercel.app/"><img src="https://img.shields.io/badge/◈_Portfolio-7C3AED?style=for-the-badge&logoColor=white&labelColor=0f0c29" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/tarundharsanrj007"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f0c29" alt="LinkedIn"/></a>
 <a href="https://github.com/Tarun007-jd"><img src="https://img.shields.io/badge/GitHub-ffffff?style=for-the-badge&logo=github&logoColor=black&labelColor=0f0c29" alt="GitHub"/></a>
 <a href="https://www.instagram.com/_.tarun_jd._"><img src="https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0f0c29" alt="Instagram"/></a>
@@ -159,7 +159,7 @@ Practising programming fundamentals and improving coding skills.
 
 <p>Open to learning, collaboration and interesting projects.</p>
 
-<a href="https://portfolio-vert-alpha-18.vercel.app/#home"><img src="https://img.shields.io/badge/◈_Portfolio-7C3AED?style=for-the-badge&logoColor=white" alt="Portfolio"/></a>
+<a href="https://tarundharsanrj.vercel.app/"><img src="https://img.shields.io/badge/◈_Portfolio-7C3AED?style=for-the-badge&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/tarundharsanrj007"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://github.com/Tarun007-jd"><img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="https://www.instagram.com/_.tarun_jd._"><img src="https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
